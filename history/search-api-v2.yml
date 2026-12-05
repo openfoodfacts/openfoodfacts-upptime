@@ -1,7 +1,7 @@
 url: https://world.openfoodfacts.org/cgi/search.pl?search_terms=banania&search_simple=1&action=process&json=1
-status: down
-code: 503
-responseTime: 486
-lastUpdated: 2026-12-05T11:21:23.503Z
+status: up
+code: 200
+responseTime: 2091
+lastUpdated: 2026-12-05T11:27:53.719Z
 startTime: 2025-05-24T13:41:20.608Z
 generator: Upptime <https://github.com/upptime/upptime>
