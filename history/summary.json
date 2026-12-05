@@ -251,16 +251,16 @@
     "url": "https://world.openfoodfacts.org/cgi/search.pl?search_terms=banania&search_simple=1&action=process&json=1",
     "icon": "https://icons.duckduckgo.com/ip3/world.openfoodfacts.org.ico",
     "slug": "search-api-v2",
-    "status": "down",
-    "uptime": "99.67%",
-    "uptimeDay": "91.77%",
-    "uptimeWeek": "73.26%",
-    "uptimeMonth": "93.85%",
+    "status": "up",
+    "uptime": "99.66%",
+    "uptimeDay": "91.40%",
+    "uptimeWeek": "73.21%",
+    "uptimeMonth": "93.83%",
     "uptimeYear": "99.49%",
     "time": 2014,
-    "timeDay": 1510,
-    "timeWeek": 1517,
-    "timeMonth": 1567,
+    "timeDay": 1542,
+    "timeWeek": 1519,
+    "timeMonth": 1568,
     "timeYear": 1914,
     "dailyMinutesDown": {
       "2026-11-30": 748,
@@ -268,7 +268,7 @@
       "2026-12-02": 784,
       "2026-12-03": 134,
       "2026-12-04": 121,
-      "2026-12-05": 63
+      "2026-12-05": 69
     }
   },
   {
@@ -500,7 +500,7 @@
       "2026-06-27": 1440,
       "2026-06-26": 1440,
       "2026-06-25": 727,
-      "2026-12-05": 465,
+      "2026-12-05": 472,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
@@ -835,7 +835,7 @@
     "timeDay": 578,
     "timeWeek": 1913,
     "timeMonth": 2721,
-    "timeYear": 4945,
+    "timeYear": 4950,
     "dailyMinutesDown": {
       "2026-06-14": 53,
       "2026-06-29": 513,
