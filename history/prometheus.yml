@@ -1,7 +1,7 @@
 url: https://prometheus.openfoodfacts.org/-/healthy
 status: up
 code: 200
-responseTime: 702
-lastUpdated: 2026-12-05T23:10:10.082Z
+responseTime: 631
+lastUpdated: 2026-12-06T23:10:25.920Z
 startTime: 2024-10-14T16:59:49.812Z
 generator: Upptime <https://github.com/upptime/upptime>
