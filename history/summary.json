@@ -401,7 +401,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "52.09%",
+    "uptimeYear": "52.08%",
     "time": 1193,
     "timeDay": 0,
     "timeWeek": 0,
@@ -498,7 +498,7 @@
       "2026-06-27": 1440,
       "2026-06-26": 1440,
       "2026-06-25": 727,
-      "2026-12-07": 1077,
+      "2026-12-07": 1092,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -1542,10 +1542,10 @@
     "slug": "datasette-instance-mirabelle",
     "status": "down",
     "uptime": "88.51%",
-    "uptimeDay": "81.09%",
-    "uptimeWeek": "94.92%",
+    "uptimeDay": "80.11%",
+    "uptimeWeek": "94.78%",
     "uptimeMonth": "74.14%",
-    "uptimeYear": "73.69%",
+    "uptimeYear": "73.68%",
     "time": 1724,
     "timeDay": 498,
     "timeWeek": 13731,
@@ -1694,7 +1694,7 @@
       "2026-12-03": 83,
       "2026-12-04": 126,
       "2026-12-06": 9,
-      "2026-12-07": 272
+      "2026-12-07": 286
     }
   },
   {
@@ -1702,17 +1702,17 @@
     "url": "https://world.openfoodfacts.net",
     "icon": "https://icons.duckduckgo.com/ip3/world.openfoodfacts.net.ico",
     "slug": "staging-deployment",
-    "status": "down",
+    "status": "up",
     "uptime": "99.74%",
-    "uptimeDay": "94.71%",
-    "uptimeWeek": "98.45%",
-    "uptimeMonth": "98.52%",
+    "uptimeDay": "93.94%",
+    "uptimeWeek": "98.34%",
+    "uptimeMonth": "98.49%",
     "uptimeYear": "99.09%",
     "time": 1836,
-    "timeDay": 1026,
-    "timeWeek": 1195,
-    "timeMonth": 1397,
-    "timeYear": 1910,
+    "timeDay": 1216,
+    "timeWeek": 1245,
+    "timeMonth": 1405,
+    "timeYear": 1911,
     "dailyMinutesDown": {
       "2026-09-22": 25,
       "2026-09-23": 16,
@@ -1769,7 +1769,7 @@
       "2026-12-02": 45,
       "2026-12-03": 9,
       "2026-12-04": 5,
-      "2026-12-07": 77
+      "2026-12-07": 88
     }
   },
   {
