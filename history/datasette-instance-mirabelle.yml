@@ -1,7 +1,7 @@
 url: https://mirabelle.openfoodfacts.org
-status: down
-code: 500
-responseTime: 472
-lastUpdated: 2026-12-07T23:13:28.712Z
+status: up
+code: 200
+responseTime: 36327
+lastUpdated: 2026-12-08T12:20:49.578Z
 startTime: 2024-05-27T16:55:30.270Z
 generator: Upptime <https://github.com/upptime/upptime>
