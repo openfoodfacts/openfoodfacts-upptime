@@ -248,16 +248,16 @@
     "url": "https://world.openfoodfacts.org/cgi/search.pl?search_terms=banania&search_simple=1&action=process&json=1",
     "icon": "https://icons.duckduckgo.com/ip3/world.openfoodfacts.org.ico",
     "slug": "search-api-v2",
-    "status": "down",
+    "status": "up",
     "uptime": "99.86%",
-    "uptimeDay": "87.33%",
-    "uptimeWeek": "88.50%",
+    "uptimeDay": "87.13%",
+    "uptimeWeek": "88.48%",
     "uptimeMonth": "97.35%",
     "uptimeYear": "99.78%",
-    "time": 2035,
-    "timeDay": 1324,
-    "timeWeek": 1633,
-    "timeMonth": 1579,
+    "time": 2032,
+    "timeDay": 1356,
+    "timeWeek": 1641,
+    "timeMonth": 1580,
     "timeYear": 1892,
     "dailyMinutesDown": {
       "2026-12-03": 8,
@@ -266,7 +266,7 @@
       "2026-12-06": 160,
       "2026-12-07": 321,
       "2026-12-08": 223,
-      "2026-12-09": 178
+      "2026-12-09": 180
     }
   },
   {
@@ -498,7 +498,7 @@
       "2026-06-27": 1440,
       "2026-06-26": 1440,
       "2026-06-25": 727,
-      "2026-12-09": 1397,
+      "2026-12-09": 1407,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
@@ -1544,9 +1544,9 @@
     "slug": "datasette-instance-mirabelle",
     "status": "down",
     "uptime": "88.41%",
-    "uptimeDay": "55.39%",
-    "uptimeWeek": "77.83%",
-    "uptimeMonth": "73.86%",
+    "uptimeDay": "54.72%",
+    "uptimeWeek": "77.73%",
+    "uptimeMonth": "73.84%",
     "uptimeYear": "73.35%",
     "time": 1790,
     "timeDay": 369,
@@ -1698,7 +1698,7 @@
       "2026-12-06": 9,
       "2026-12-08": 741,
       "2026-12-07": 634,
-      "2026-12-09": 642
+      "2026-12-09": 652
     }
   },
   {
