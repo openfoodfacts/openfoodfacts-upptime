@@ -248,15 +248,15 @@
     "url": "https://world.openfoodfacts.org/cgi/search.pl?search_terms=banania&search_simple=1&action=process&json=1",
     "icon": "https://icons.duckduckgo.com/ip3/world.openfoodfacts.org.ico",
     "slug": "search-api-v2",
-    "status": "down",
-    "uptime": "99.85%",
-    "uptimeDay": "83.90%",
-    "uptimeWeek": "87.49%",
-    "uptimeMonth": "97.12%",
+    "status": "up",
+    "uptime": "99.84%",
+    "uptimeDay": "82.56%",
+    "uptimeWeek": "87.30%",
+    "uptimeMonth": "97.08%",
     "uptimeYear": "99.76%",
     "time": 1978,
-    "timeDay": 1403,
-    "timeWeek": 1623,
+    "timeDay": 1405,
+    "timeWeek": 1625,
     "timeMonth": 1586,
     "timeYear": 1885,
     "dailyMinutesDown": {
@@ -265,7 +265,7 @@
       "2026-12-08": 223,
       "2026-12-09": 187,
       "2026-12-10": 341,
-      "2026-12-11": 73
+      "2026-12-11": 92
     }
   },
   {
@@ -497,7 +497,7 @@
       "2026-06-27": 1440,
       "2026-06-26": 1440,
       "2026-06-25": 727,
-      "2026-12-11": 720,
+      "2026-12-11": 746,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
@@ -1545,8 +1545,8 @@
     "uptime": "88.26%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "57.74%",
-    "uptimeMonth": "68.84%",
-    "uptimeYear": "72.94%",
+    "uptimeMonth": "68.78%",
+    "uptimeYear": "72.93%",
     "time": 1789,
     "timeDay": 283,
     "timeWeek": 14039,
@@ -1697,7 +1697,7 @@
       "2026-12-06": 9,
       "2026-12-08": 741,
       "2026-12-07": 634,
-      "2026-12-11": 721,
+      "2026-12-11": 747,
       "2026-12-10": 1440,
       "2026-12-09": 684
     }
