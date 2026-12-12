@@ -68,7 +68,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "94.42%",
+    "uptimeYear": "94.43%",
     "time": 1127,
     "timeDay": 1115,
     "timeWeek": 9265,
@@ -247,16 +247,16 @@
     "url": "https://world.openfoodfacts.org/cgi/search.pl?search_terms=banania&search_simple=1&action=process&json=1",
     "icon": "https://icons.duckduckgo.com/ip3/world.openfoodfacts.org.ico",
     "slug": "search-api-v2",
-    "status": "down",
+    "status": "up",
     "uptime": "99.85%",
-    "uptimeDay": "85.14%",
-    "uptimeWeek": "87.68%",
-    "uptimeMonth": "97.16%",
+    "uptimeDay": "84.75%",
+    "uptimeWeek": "87.59%",
+    "uptimeMonth": "97.14%",
     "uptimeYear": "99.76%",
-    "time": 2018,
-    "timeDay": 1604,
-    "timeWeek": 1636,
-    "timeMonth": 1591,
+    "time": 2015,
+    "timeDay": 1630,
+    "timeWeek": 1640,
+    "timeMonth": 1593,
     "timeYear": 1875,
     "dailyMinutesDown": {
       "2026-12-07": 165,
@@ -264,7 +264,7 @@
       "2026-12-09": 187,
       "2026-12-10": 341,
       "2026-12-11": 173,
-      "2026-12-12": 156
+      "2026-12-12": 166
     }
   },
   {
@@ -396,7 +396,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/support.openfoodfacts.org.ico",
     "slug": "support-platform",
     "status": "down",
-    "uptime": "85.15%",
+    "uptime": "85.14%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -496,7 +496,7 @@
       "2026-06-27": 1440,
       "2026-06-26": 1440,
       "2026-06-25": 727,
-      "2026-12-12": 1064,
+      "2026-12-12": 1080,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -1532,9 +1532,9 @@
     "slug": "datasette-instance-mirabelle",
     "status": "down",
     "uptime": "88.25%",
-    "uptimeDay": "80.28%",
-    "uptimeWeek": "54.75%",
-    "uptimeMonth": "68.08%",
+    "uptimeDay": "79.19%",
+    "uptimeWeek": "54.59%",
+    "uptimeMonth": "68.04%",
     "uptimeYear": "72.87%",
     "time": 1831,
     "timeDay": 611,
@@ -1689,7 +1689,7 @@
       "2026-12-11": 770,
       "2026-12-10": 1440,
       "2026-12-09": 684,
-      "2026-12-12": 284
+      "2026-12-12": 300
     }
   },
   {
