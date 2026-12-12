@@ -247,15 +247,15 @@
     "url": "https://world.openfoodfacts.org/cgi/search.pl?search_terms=banania&search_simple=1&action=process&json=1",
     "icon": "https://icons.duckduckgo.com/ip3/world.openfoodfacts.org.ico",
     "slug": "search-api-v2",
-    "status": "down",
-    "uptime": "99.85%",
-    "uptimeDay": "84.72%",
-    "uptimeWeek": "87.44%",
-    "uptimeMonth": "97.11%",
+    "status": "up",
+    "uptime": "99.84%",
+    "uptimeDay": "84.69%",
+    "uptimeWeek": "87.42%",
+    "uptimeMonth": "97.10%",
     "uptimeYear": "99.76%",
     "time": 2018,
-    "timeDay": 1569,
-    "timeWeek": 1635,
+    "timeDay": 1622,
+    "timeWeek": 1638,
     "timeMonth": 1590,
     "timeYear": 1875,
     "dailyMinutesDown": {
@@ -264,7 +264,7 @@
       "2026-12-09": 187,
       "2026-12-10": 341,
       "2026-12-11": 173,
-      "2026-12-12": 147
+      "2026-12-12": 150
     }
   },
   {
@@ -496,7 +496,7 @@
       "2026-06-27": 1440,
       "2026-06-26": 1440,
       "2026-06-25": 727,
-      "2026-12-12": 1033,
+      "2026-12-12": 1042,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -1532,9 +1532,9 @@
     "slug": "datasette-instance-mirabelle",
     "status": "down",
     "uptime": "88.25%",
-    "uptimeDay": "82.45%",
-    "uptimeWeek": "55.06%",
-    "uptimeMonth": "68.15%",
+    "uptimeDay": "81.82%",
+    "uptimeWeek": "54.97%",
+    "uptimeMonth": "68.13%",
     "uptimeYear": "72.88%",
     "time": 1831,
     "timeDay": 611,
@@ -1689,7 +1689,7 @@
       "2026-12-11": 770,
       "2026-12-10": 1440,
       "2026-12-09": 684,
-      "2026-12-12": 253
+      "2026-12-12": 262
     }
   },
   {
@@ -1774,11 +1774,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/beta.openfoodfacts.net.ico",
     "slug": "explorer-staging",
     "status": "down",
-    "uptime": "94.96%",
+    "uptime": "94.97%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "94.96%",
+    "uptimeYear": "94.97%",
     "time": 425,
     "timeDay": 350,
     "timeWeek": 380,
