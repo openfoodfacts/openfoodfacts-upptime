@@ -1,7 +1,7 @@
 url: https://metrics.openfoodfacts.org
-status: down
-code: 500
-responseTime: 18043
-lastUpdated: 2026-12-13T09:06:22.536Z
+status: up
+code: 200
+responseTime: 4157
+lastUpdated: 2026-12-13T09:20:21.290Z
 startTime: 2023-03-20T22:33:33.000Z
 generator: Upptime <https://github.com/upptime/upptime>
