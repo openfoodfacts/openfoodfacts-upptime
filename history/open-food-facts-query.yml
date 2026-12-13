@@ -1,7 +1,7 @@
 url: https://query.openfoodfacts.org/health
-status: down
-code: 502
-responseTime: 494
-lastUpdated: 2026-12-13T01:10:26.960Z
+status: up
+code: 200
+responseTime: 930
+lastUpdated: 2026-12-13T01:37:37.885Z
 startTime: 2024-05-27T12:27:20.819Z
 generator: Upptime <https://github.com/upptime/upptime>
