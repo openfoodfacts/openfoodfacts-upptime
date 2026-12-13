@@ -68,7 +68,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "94.71%",
+    "uptimeYear": "94.72%",
     "time": 1128,
     "timeDay": 920,
     "timeWeek": 9275,
@@ -246,16 +246,16 @@
     "url": "https://world.openfoodfacts.org/cgi/search.pl?search_terms=banania&search_simple=1&action=process&json=1",
     "icon": "https://icons.duckduckgo.com/ip3/world.openfoodfacts.org.ico",
     "slug": "search-api-v2",
-    "status": "down",
+    "status": "up",
     "uptime": "99.84%",
-    "uptimeDay": "80.33%",
-    "uptimeWeek": "86.76%",
+    "uptimeDay": "80.13%",
+    "uptimeWeek": "86.73%",
     "uptimeMonth": "96.95%",
     "uptimeYear": "99.75%",
-    "time": 1995,
-    "timeDay": 2680,
-    "timeWeek": 1784,
-    "timeMonth": 1620,
+    "time": 1992,
+    "timeDay": 2783,
+    "timeWeek": 1800,
+    "timeMonth": 1623,
     "timeYear": 1875,
     "dailyMinutesDown": {
       "2026-12-08": 179,
@@ -263,7 +263,7 @@
       "2026-12-10": 341,
       "2026-12-11": 173,
       "2026-12-12": 231,
-      "2026-12-13": 227
+      "2026-12-13": 230
     }
   },
   {
@@ -495,7 +495,7 @@
       "2026-06-27": 1440,
       "2026-06-26": 1440,
       "2026-06-25": 727,
-      "2026-12-13": 1154,
+      "2026-12-13": 1167,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
@@ -831,9 +831,9 @@
     "slug": "robotoff",
     "status": "down",
     "uptime": "98.64%",
-    "uptimeDay": "25.59%",
-    "uptimeWeek": "87.79%",
-    "uptimeMonth": "90.99%",
+    "uptimeDay": "24.70%",
+    "uptimeWeek": "87.66%",
+    "uptimeMonth": "90.96%",
     "uptimeYear": "96.52%",
     "time": 4600,
     "timeDay": 1357,
@@ -890,7 +890,7 @@
       "2026-11-28": 801,
       "2026-12-11": 148,
       "2026-12-12": 12,
-      "2026-12-13": 1071
+      "2026-12-13": 1084
     }
   },
   {
@@ -1484,9 +1484,9 @@
     "slug": "open-food-facts-query",
     "status": "down",
     "uptime": "98.12%",
-    "uptimeDay": "25.60%",
-    "uptimeWeek": "89.37%",
-    "uptimeMonth": "97.50%",
+    "uptimeDay": "24.72%",
+    "uptimeWeek": "89.25%",
+    "uptimeMonth": "97.47%",
     "uptimeYear": "97.72%",
     "time": 1190,
     "timeDay": 1146,
@@ -1525,7 +1525,7 @@
       "2026-11-09": 580,
       "2026-11-08": 1394,
       "2026-11-15": 23,
-      "2026-12-13": 1071
+      "2026-12-13": 1084
     }
   },
   {
@@ -1536,8 +1536,8 @@
     "status": "down",
     "uptime": "88.15%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "39.66%",
-    "uptimeMonth": "64.58%",
+    "uptimeWeek": "39.53%",
+    "uptimeMonth": "64.55%",
     "uptimeYear": "72.58%",
     "time": 1831,
     "timeDay": 368,
@@ -1692,7 +1692,7 @@
       "2026-12-11": 770,
       "2026-12-10": 1440,
       "2026-12-09": 684,
-      "2026-12-13": 1155,
+      "2026-12-13": 1168,
       "2026-12-12": 659
     }
   },
