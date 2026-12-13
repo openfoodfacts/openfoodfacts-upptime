@@ -1,7 +1,7 @@
 url: https://prices.openfoodfacts.net/api/v1/status
-status: up
-code: 200
-responseTime: 542
-lastUpdated: 2026-12-12T23:18:46.576Z
+status: down
+code: 500
+responseTime: 4846
+lastUpdated: 2026-12-13T08:56:47.143Z
 startTime: 2025-02-02T17:56:58.871Z
 generator: Upptime <https://github.com/upptime/upptime>
