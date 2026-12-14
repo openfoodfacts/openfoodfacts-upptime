@@ -1,7 +1,7 @@
 url: https://search.openfoodfacts.org/?q=Nutella
-status: down
-code: 500
-responseTime: 6970
-lastUpdated: 2026-12-14T19:13:36.101Z
+status: up
+code: 200
+responseTime: 737
+lastUpdated: 2026-12-14T19:30:19.497Z
 startTime: 2024-05-11T15:56:47.774Z
 generator: Upptime <https://github.com/upptime/upptime>
