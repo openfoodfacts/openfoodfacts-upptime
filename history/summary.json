@@ -244,16 +244,16 @@
     "url": "https://world.openfoodfacts.org/cgi/search.pl?search_terms=banania&search_simple=1&action=process&json=1",
     "icon": "https://icons.duckduckgo.com/ip3/world.openfoodfacts.org.ico",
     "slug": "search-api-v2",
-    "status": "down",
+    "status": "up",
     "uptime": "99.81%",
-    "uptimeDay": "78.39%",
-    "uptimeWeek": "84.20%",
-    "uptimeMonth": "96.37%",
+    "uptimeDay": "78.28%",
+    "uptimeWeek": "84.17%",
+    "uptimeMonth": "96.36%",
     "uptimeYear": "99.70%",
-    "time": 1959,
-    "timeDay": 1394,
-    "timeWeek": 1674,
-    "timeMonth": 1630,
+    "time": 1957,
+    "timeDay": 1479,
+    "timeWeek": 1678,
+    "timeMonth": 1631,
     "timeYear": 1863,
     "dailyMinutesDown": {
       "2026-12-09": 22,
@@ -262,7 +262,7 @@
       "2026-12-12": 231,
       "2026-12-13": 267,
       "2026-12-14": 309,
-      "2026-12-15": 251
+      "2026-12-15": 254
     }
   },
   {
@@ -494,7 +494,7 @@
       "2026-06-27": 1440,
       "2026-06-26": 1440,
       "2026-06-25": 727,
-      "2026-12-15": 1230,
+      "2026-12-15": 1245,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -1024,8 +1024,8 @@
     "status": "down",
     "uptime": "99.34%",
     "uptimeDay": "25.36%",
-    "uptimeWeek": "86.44%",
-    "uptimeMonth": "96.47%",
+    "uptimeWeek": "86.30%",
+    "uptimeMonth": "96.43%",
     "uptimeYear": "99.33%",
     "time": 1565,
     "timeDay": 26822,
@@ -1051,7 +1051,7 @@
       "2026-12-12": 9,
       "2026-12-13": 10,
       "2026-12-14": 412,
-      "2026-12-15": 937
+      "2026-12-15": 951
     }
   },
   {
@@ -1542,7 +1542,7 @@
     "status": "down",
     "uptime": "87.96%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "23.97%",
+    "uptimeWeek": "23.83%",
     "uptimeMonth": "59.98%",
     "uptimeYear": "72.02%",
     "time": 1831,
@@ -1698,7 +1698,7 @@
       "2026-12-11": 770,
       "2026-12-10": 1440,
       "2026-12-09": 684,
-      "2026-12-15": 1232,
+      "2026-12-15": 1246,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 659
