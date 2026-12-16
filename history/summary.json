@@ -14,7 +14,7 @@
     "timeDay": 1673,
     "timeWeek": 1574,
     "timeMonth": 1766,
-    "timeYear": 2477,
+    "timeYear": 2480,
     "dailyMinutesDown": {
       "2025-12-26": 125,
       "2025-12-27": 14,
@@ -72,7 +72,7 @@
     "timeDay": 938,
     "timeWeek": 12514,
     "timeMonth": 5820,
-    "timeYear": 1241,
+    "timeYear": 1243,
     "dailyMinutesDown": {
       "2025-12-24": 34,
       "2025-12-27": 14,
@@ -151,7 +151,7 @@
     "timeDay": 484,
     "timeWeek": 466,
     "timeMonth": 507,
-    "timeYear": 661,
+    "timeYear": 663,
     "dailyMinutesDown": {
       "2025-12-22": 42,
       "2025-12-24": 12,
@@ -204,7 +204,7 @@
     "timeDay": 642,
     "timeWeek": 577,
     "timeMonth": 514,
-    "timeYear": 619,
+    "timeYear": 621,
     "dailyMinutesDown": {
       "2025-12-21": 14,
       "2025-12-26": 106,
@@ -242,16 +242,16 @@
     "url": "https://world.openfoodfacts.org/cgi/search.pl?search_terms=banania&search_simple=1&action=process&json=1",
     "icon": "https://icons.duckduckgo.com/ip3/world.openfoodfacts.org.ico",
     "slug": "search-api-v2",
-    "status": "down",
+    "status": "up",
     "uptime": "99.81%",
-    "uptimeDay": "79.92%",
-    "uptimeWeek": "84.16%",
+    "uptimeDay": "79.74%",
+    "uptimeWeek": "84.13%",
     "uptimeMonth": "96.35%",
     "uptimeYear": "99.70%",
-    "time": 1985,
-    "timeDay": 1421,
-    "timeWeek": 1685,
-    "timeMonth": 1633,
+    "time": 1986,
+    "timeDay": 1442,
+    "timeWeek": 1687,
+    "timeMonth": 1634,
     "timeYear": 1857,
     "dailyMinutesDown": {
       "2026-12-10": 48,
@@ -260,7 +260,7 @@
       "2026-12-13": 267,
       "2026-12-14": 309,
       "2026-12-15": 286,
-      "2026-12-16": 286
+      "2026-12-16": 288
     }
   },
   {
@@ -278,7 +278,7 @@
     "timeDay": 1032,
     "timeWeek": 6453,
     "timeMonth": 2261,
-    "timeYear": 3830,
+    "timeYear": 3835,
     "dailyMinutesDown": {
       "2026-01-27": 42,
       "2026-01-28": 47,
@@ -372,7 +372,7 @@
     "timeDay": 1821,
     "timeWeek": 1626,
     "timeMonth": 1894,
-    "timeYear": 1749,
+    "timeYear": 1750,
     "dailyMinutesDown": {
       "2026-01-21": 10,
       "2026-03-18": 28,
@@ -396,12 +396,12 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "49.57%",
+    "uptimeYear": "49.56%",
     "time": 1189,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 1077,
+    "timeYear": 1078,
     "dailyMinutesDown": {
       "2026-01-19": 667,
       "2026-01-18": 1440,
@@ -492,7 +492,7 @@
       "2026-06-27": 1440,
       "2026-06-26": 1440,
       "2026-06-25": 727,
-      "2026-12-16": 1375,
+      "2026-12-16": 1390,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -655,7 +655,7 @@
     "timeDay": 1255,
     "timeWeek": 4083,
     "timeMonth": 2083,
-    "timeYear": 1329,
+    "timeYear": 1330,
     "dailyMinutesDown": {
       "2026-02-14": 15,
       "2026-03-18": 27,
@@ -694,7 +694,7 @@
     "timeDay": 785,
     "timeWeek": 660,
     "timeMonth": 1017,
-    "timeYear": 1215,
+    "timeYear": 1214,
     "dailyMinutesDown": {
       "2026-03-18": 26,
       "2026-03-27": 21,
@@ -724,7 +724,7 @@
     "timeDay": 1126,
     "timeWeek": 1139,
     "timeMonth": 1276,
-    "timeYear": 1700,
+    "timeYear": 1702,
     "dailyMinutesDown": {
       "2026-10-19": 458,
       "2026-10-18": 1440,
@@ -761,7 +761,7 @@
     "timeDay": 564,
     "timeWeek": 572,
     "timeMonth": 686,
-    "timeYear": 1275,
+    "timeYear": 1274,
     "dailyMinutesDown": {
       "2026-04-14": 791,
       "2026-04-13": 682,
@@ -802,7 +802,7 @@
     "timeDay": 1162,
     "timeWeek": 1944,
     "timeMonth": 1492,
-    "timeYear": 1233,
+    "timeYear": 1234,
     "dailyMinutesDown": {
       "2026-02-14": 15,
       "2026-02-19": 536,
@@ -840,7 +840,7 @@
     "timeDay": 623,
     "timeWeek": 2852,
     "timeMonth": 2538,
-    "timeYear": 4898,
+    "timeYear": 4904,
     "dailyMinutesDown": {
       "2026-07-19": 1020,
       "2026-07-18": 415,
@@ -910,7 +910,7 @@
     "timeDay": 750,
     "timeWeek": 758,
     "timeMonth": 660,
-    "timeYear": 765,
+    "timeYear": 766,
     "dailyMinutesDown": {
       "2026-01-15": 48,
       "2026-01-16": 49,
@@ -951,7 +951,7 @@
     "timeDay": 615,
     "timeWeek": 574,
     "timeMonth": 640,
-    "timeYear": 1304,
+    "timeYear": 1305,
     "dailyMinutesDown": {
       "2025-12-26": 115,
       "2026-01-19": 43,
@@ -996,7 +996,7 @@
     "timeDay": 561,
     "timeWeek": 537,
     "timeMonth": 584,
-    "timeYear": 782,
+    "timeYear": 783,
     "dailyMinutesDown": {
       "2026-07-05": 64,
       "2026-07-15": 932,
@@ -1029,7 +1029,7 @@
     "timeDay": 601,
     "timeWeek": 9546,
     "timeMonth": 9326,
-    "timeYear": 2020,
+    "timeYear": 2023,
     "dailyMinutesDown": {
       "2026-07-01": 704,
       "2026-06-30": 560,
@@ -1067,7 +1067,7 @@
     "timeDay": 465,
     "timeWeek": 398,
     "timeMonth": 462,
-    "timeYear": 354,
+    "timeYear": 355,
     "dailyMinutesDown": {
       "2026-04-21": 17,
       "2026-06-30": 382,
@@ -1092,7 +1092,7 @@
     "timeDay": 3927,
     "timeWeek": 3410,
     "timeMonth": 4204,
-    "timeYear": 4393,
+    "timeYear": 4396,
     "dailyMinutesDown": {
       "2025-12-17": 21,
       "2025-12-18": 10,
@@ -1162,7 +1162,7 @@
     "timeDay": 3113,
     "timeWeek": 2688,
     "timeMonth": 3420,
-    "timeYear": 3702,
+    "timeYear": 3705,
     "dailyMinutesDown": {
       "2025-12-19": 20,
       "2025-12-27": 16,
@@ -1210,7 +1210,7 @@
     "timeDay": 653,
     "timeWeek": 618,
     "timeMonth": 721,
-    "timeYear": 689,
+    "timeYear": 690,
     "dailyMinutesDown": {
       "2025-12-27": 11,
       "2025-12-30": 14,
@@ -1245,7 +1245,7 @@
     "timeDay": 732,
     "timeWeek": 634,
     "timeMonth": 694,
-    "timeYear": 607,
+    "timeYear": 608,
     "dailyMinutesDown": {
       "2025-12-27": 11,
       "2025-12-30": 13,
@@ -1281,7 +1281,7 @@
     "timeDay": 602,
     "timeWeek": 546,
     "timeMonth": 620,
-    "timeYear": 650,
+    "timeYear": 651,
     "dailyMinutesDown": {
       "2026-06-04": 84,
       "2026-11-02": 49
@@ -1327,7 +1327,7 @@
     "timeDay": 1696,
     "timeWeek": 1620,
     "timeMonth": 1434,
-    "timeYear": 2916,
+    "timeYear": 2920,
     "dailyMinutesDown": {
       "2025-12-19": 14,
       "2025-12-20": 16,
@@ -1428,8 +1428,8 @@
     "time": 1517,
     "timeDay": 1283,
     "timeWeek": 1245,
-    "timeMonth": 1394,
-    "timeYear": 1526,
+    "timeMonth": 1389,
+    "timeYear": 1528,
     "dailyMinutesDown": {
       "2025-12-27": 9,
       "2025-12-30": 12,
@@ -1464,8 +1464,8 @@
     "time": 1242,
     "timeDay": 1261,
     "timeWeek": 1147,
-    "timeMonth": 1146,
-    "timeYear": 1496,
+    "timeMonth": 1137,
+    "timeYear": 1499,
     "dailyMinutesDown": {
       "2026-03-11": 42,
       "2026-03-17": 30,
@@ -1494,8 +1494,8 @@
     "time": 1188,
     "timeDay": 653,
     "timeWeek": 1086,
-    "timeMonth": 1099,
-    "timeYear": 1279,
+    "timeMonth": 1083,
+    "timeYear": 1281,
     "dailyMinutesDown": {
       "2025-12-17": 536,
       "2025-12-27": 9,
@@ -1541,13 +1541,13 @@
     "uptime": "87.85%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "14.40%",
-    "uptimeMonth": "58.70%",
-    "uptimeYear": "71.72%",
+    "uptimeMonth": "58.66%",
+    "uptimeYear": "71.71%",
     "time": 1828,
     "timeDay": 355,
     "timeWeek": 4148,
-    "timeMonth": 6790,
-    "timeYear": 2150,
+    "timeMonth": 6952,
+    "timeYear": 2154,
     "dailyMinutesDown": {
       "2025-12-30": 11,
       "2026-01-29": 20,
@@ -1696,7 +1696,7 @@
       "2026-12-11": 770,
       "2026-12-10": 1440,
       "2026-12-09": 684,
-      "2026-12-16": 1376,
+      "2026-12-16": 1391,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -1717,8 +1717,8 @@
     "time": 1974,
     "timeDay": 1469,
     "timeWeek": 5730,
-    "timeMonth": 2326,
-    "timeYear": 2058,
+    "timeMonth": 2329,
+    "timeYear": 2060,
     "dailyMinutesDown": {
       "2026-10-08": 30,
       "2026-10-10": 13,
@@ -1817,7 +1817,7 @@
     "timeDay": 665,
     "timeWeek": 612,
     "timeMonth": 648,
-    "timeYear": 735,
+    "timeYear": 736,
     "dailyMinutesDown": {
       "2026-01-15": 27,
       "2026-01-16": 33,
@@ -1843,7 +1843,7 @@
     "timeDay": 3450,
     "timeWeek": 2324,
     "timeMonth": 1276,
-    "timeYear": 1227,
+    "timeYear": 1229,
     "dailyMinutesDown": {
       "2025-12-17": 11,
       "2026-01-18": 42,
@@ -1878,8 +1878,8 @@
     "time": 1442,
     "timeDay": 987,
     "timeWeek": 1157,
-    "timeMonth": 1205,
-    "timeYear": 1591,
+    "timeMonth": 1202,
+    "timeYear": 1593,
     "dailyMinutesDown": {
       "2026-04-24": 16,
       "2026-09-21": 99,
@@ -1903,7 +1903,7 @@
     "time": 708,
     "timeDay": 1092,
     "timeWeek": 830,
-    "timeMonth": 702,
+    "timeMonth": 705,
     "timeYear": 696,
     "dailyMinutesDown": {
       "2026-02-19": 536,
@@ -1925,8 +1925,8 @@
     "time": 1272,
     "timeDay": 1604,
     "timeWeek": 4109,
-    "timeMonth": 1892,
-    "timeYear": 1434,
+    "timeMonth": 1936,
+    "timeYear": 1436,
     "dailyMinutesDown": {
       "2025-12-22": 10,
       "2026-09-21": 108,
@@ -1952,8 +1952,8 @@
     "time": 1436,
     "timeDay": 1345,
     "timeWeek": 1431,
-    "timeMonth": 4319,
-    "timeYear": 1544,
+    "timeMonth": 4423,
+    "timeYear": 1546,
     "dailyMinutesDown": {
       "2026-02-16": 110,
       "2026-03-18": 9,
@@ -1977,7 +1977,7 @@
     "time": 1710,
     "timeDay": 1861,
     "timeWeek": 1659,
-    "timeMonth": 1908,
+    "timeMonth": 1898,
     "timeYear": 1710,
     "dailyMinutesDown": {
       "2026-03-09": 47,
