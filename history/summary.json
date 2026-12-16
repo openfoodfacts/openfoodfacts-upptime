@@ -250,7 +250,7 @@
     "uptimeYear": "99.70%",
     "time": 1996,
     "timeDay": 1515,
-    "timeWeek": 1688,
+    "timeWeek": 1693,
     "timeMonth": 1632,
     "timeYear": 1858,
     "dailyMinutesDown": {
@@ -492,7 +492,7 @@
       "2026-06-27": 1440,
       "2026-06-26": 1440,
       "2026-06-25": 727,
-      "2026-12-16": 774,
+      "2026-12-16": 797,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -1696,7 +1696,7 @@
       "2026-12-11": 770,
       "2026-12-10": 1440,
       "2026-12-09": 684,
-      "2026-12-16": 776,
+      "2026-12-16": 799,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -1710,9 +1710,9 @@
     "slug": "staging-deployment",
     "status": "down",
     "uptime": "99.76%",
-    "uptimeDay": "79.76%",
-    "uptimeWeek": "94.88%",
-    "uptimeMonth": "97.26%",
+    "uptimeDay": "78.16%",
+    "uptimeWeek": "94.65%",
+    "uptimeMonth": "97.20%",
     "uptimeYear": "99.16%",
     "time": 1974,
     "timeDay": 17486,
@@ -1771,7 +1771,7 @@
       "2026-12-13": 6,
       "2026-12-14": 40,
       "2026-12-15": 51,
-      "2026-12-16": 240
+      "2026-12-16": 263
     }
   },
   {
@@ -1832,16 +1832,16 @@
     "url": "https://facets-kp.openfoodfacts.net/render-to-html?facet_tag=categories&value_tag=en:open-beauty-facts&lang_code=en&country=world",
     "icon": "https://icons.duckduckgo.com/ip3/facets-kp.openfoodfacts.net.ico",
     "slug": "knowledge-panels-for-facets-staging",
-    "status": "down",
+    "status": "up",
     "uptime": "99.21%",
-    "uptimeDay": "83.94%",
-    "uptimeWeek": "97.71%",
-    "uptimeMonth": "99.47%",
+    "uptimeDay": "82.52%",
+    "uptimeWeek": "97.50%",
+    "uptimeMonth": "99.43%",
     "uptimeYear": "99.81%",
-    "time": 1130,
-    "timeDay": 3379,
-    "timeWeek": 1550,
-    "timeMonth": 923,
+    "time": 1132,
+    "timeDay": 2658,
+    "timeWeek": 1502,
+    "timeMonth": 934,
     "timeYear": 1203,
     "dailyMinutesDown": {
       "2025-12-17": 11,
@@ -1860,7 +1860,7 @@
       "2026-05-17": 27,
       "2026-09-21": 58,
       "2026-11-02": 20,
-      "2026-12-16": 232
+      "2026-12-16": 252
     }
   },
   {
