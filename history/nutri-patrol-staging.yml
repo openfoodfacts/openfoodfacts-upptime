@@ -1,7 +1,7 @@
 url: https://nutripatrol.openfoodfacts.net
-status: down
-code: 502
-responseTime: 461
-lastUpdated: 2026-12-16T18:42:29.692Z
+status: up
+code: 200
+responseTime: 806
+lastUpdated: 2026-12-16T18:57:16.498Z
 startTime: 2025-02-02T17:56:55.234Z
 generator: Upptime <https://github.com/upptime/upptime>
