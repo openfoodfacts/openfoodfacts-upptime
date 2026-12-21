@@ -1,7 +1,7 @@
 url: https://world.openfoodfacts.org/api/v2/product/3175681257511?fields=product_name,code
 status: up
 code: 200
-responseTime: 543
-lastUpdated: 2026-12-19T23:07:43.420Z
+responseTime: 463
+lastUpdated: 2026-12-21T23:09:35.078Z
 startTime: 2023-06-07T18:33:37.000Z
 generator: Upptime <https://github.com/upptime/upptime>
