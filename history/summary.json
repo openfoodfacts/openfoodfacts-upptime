@@ -240,15 +240,15 @@
     "url": "https://world.openfoodfacts.org/cgi/search.pl?search_terms=banania&search_simple=1&action=process&json=1",
     "icon": "https://icons.duckduckgo.com/ip3/world.openfoodfacts.org.ico",
     "slug": "search-api-v2",
-    "status": "down",
+    "status": "up",
     "uptime": "99.87%",
-    "uptimeDay": "77.72%",
-    "uptimeWeek": "88.92%",
-    "uptimeMonth": "97.45%",
+    "uptimeDay": "77.53%",
+    "uptimeWeek": "88.89%",
+    "uptimeMonth": "97.44%",
     "uptimeYear": "99.79%",
-    "time": 1900,
-    "timeDay": 1457,
-    "timeWeek": 1496,
+    "time": 1896,
+    "timeDay": 1473,
+    "timeWeek": 1499,
     "timeMonth": 1607,
     "timeYear": 1822,
     "dailyMinutesDown": {
@@ -256,7 +256,7 @@
       "2026-12-20": 244,
       "2026-12-21": 280,
       "2026-12-22": 216,
-      "2026-12-23": 216
+      "2026-12-23": 219
     }
   },
   {
@@ -392,7 +392,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "47.76%",
+    "uptimeYear": "47.75%",
     "time": 1190,
     "timeDay": 0,
     "timeWeek": 0,
@@ -488,7 +488,7 @@
       "2026-06-27": 1440,
       "2026-06-26": 1440,
       "2026-06-25": 727,
-      "2026-12-23": 818,
+      "2026-12-23": 832,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -1529,9 +1529,9 @@
     "slug": "datasette-instance-mirabelle",
     "status": "down",
     "uptime": "87.34%",
-    "uptimeDay": "97.90%",
+    "uptimeDay": "96.95%",
     "uptimeWeek": "14.43%",
-    "uptimeMonth": "47.00%",
+    "uptimeMonth": "46.97%",
     "uptimeYear": "70.18%",
     "time": 1853,
     "timeDay": 490,
@@ -1697,7 +1697,7 @@
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 659,
-      "2026-12-23": 30
+      "2026-12-23": 44
     }
   },
   {
@@ -1708,7 +1708,7 @@
     "status": "up",
     "uptime": "99.74%",
     "uptimeDay": "95.63%",
-    "uptimeWeek": "95.78%",
+    "uptimeWeek": "95.91%",
     "uptimeMonth": "96.64%",
     "uptimeYear": "99.09%",
     "time": 2064,
