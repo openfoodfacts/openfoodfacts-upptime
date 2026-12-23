@@ -1,7 +1,7 @@
 url: https://world.openfoodfacts.net
-status: down
-code: 502
-responseTime: 2277
-lastUpdated: 2026-12-23T16:20:24.378Z
+status: up
+code: 200
+responseTime: 1374
+lastUpdated: 2026-12-23T17:31:21.204Z
 startTime: 2023-06-07T18:33:37.000Z
 generator: Upptime <https://github.com/upptime/upptime>
