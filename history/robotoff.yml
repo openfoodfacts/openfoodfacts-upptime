@@ -1,7 +1,7 @@
 url: https://robotoff.openfoodfacts.org/api/v1/health
-status: down
-code: 502
-responseTime: 475
-lastUpdated: 2026-12-23T18:46:07.033Z
+status: up
+code: 200
+responseTime: 376
+lastUpdated: 2026-12-23T18:56:55.417Z
 startTime: 2024-05-27T07:56:57.943Z
 generator: Upptime <https://github.com/upptime/upptime>
