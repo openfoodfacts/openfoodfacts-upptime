@@ -248,7 +248,7 @@
     "uptimeYear": "99.79%",
     "time": 1889,
     "timeDay": 1507,
-    "timeWeek": 1509,
+    "timeWeek": 1507,
     "timeMonth": 1610,
     "timeYear": 1822,
     "dailyMinutesDown": {
@@ -333,10 +333,10 @@
     "slug": "folksonomy-engine",
     "status": "down",
     "uptime": "99.30%",
-    "uptimeDay": "96.66%",
-    "uptimeWeek": "99.52%",
-    "uptimeMonth": "99.89%",
-    "uptimeYear": "99.70%",
+    "uptimeDay": "94.83%",
+    "uptimeWeek": "99.26%",
+    "uptimeMonth": "99.83%",
+    "uptimeYear": "99.69%",
     "time": 907,
     "timeDay": 919,
     "timeWeek": 911,
@@ -351,7 +351,7 @@
       "2026-04-12": 14,
       "2026-11-02": 97,
       "2026-11-19": 6,
-      "2026-12-23": 48
+      "2026-12-23": 74
     }
   },
   {
@@ -390,11 +390,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/support.openfoodfacts.org.ico",
     "slug": "support-platform",
     "status": "down",
-    "uptime": "84.47%",
+    "uptime": "84.46%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "47.72%",
+    "uptimeYear": "47.71%",
     "time": 1190,
     "timeDay": 0,
     "timeWeek": 0,
@@ -490,7 +490,7 @@
       "2026-06-27": 1440,
       "2026-06-26": 1440,
       "2026-06-25": 727,
-      "2026-12-23": 1027,
+      "2026-12-23": 1053,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -1291,16 +1291,16 @@
     "url": "https://forum.openfoodfacts.org",
     "icon": "https://icons.duckduckgo.com/ip3/forum.openfoodfacts.org.ico",
     "slug": "forum",
-    "status": "down",
+    "status": "up",
     "uptime": "98.72%",
-    "uptimeDay": "96.68%",
-    "uptimeWeek": "99.53%",
-    "uptimeMonth": "99.86%",
+    "uptimeDay": "95.06%",
+    "uptimeWeek": "99.29%",
+    "uptimeMonth": "99.81%",
     "uptimeYear": "99.87%",
     "time": 967,
-    "timeDay": 2401,
-    "timeWeek": 1727,
-    "timeMonth": 1424,
+    "timeDay": 1849,
+    "timeWeek": 1531,
+    "timeMonth": 1399,
     "timeYear": 962,
     "dailyMinutesDown": {
       "2026-03-12": 219,
@@ -1308,7 +1308,7 @@
       "2026-10-21": 323,
       "2026-11-02": 44,
       "2026-12-13": 13,
-      "2026-12-23": 48
+      "2026-12-23": 71
     }
   },
   {
@@ -1533,9 +1533,9 @@
     "slug": "datasette-instance-mirabelle",
     "status": "down",
     "uptime": "87.33%",
-    "uptimeDay": "83.41%",
+    "uptimeDay": "81.59%",
     "uptimeWeek": "14.43%",
-    "uptimeMonth": "46.52%",
+    "uptimeMonth": "46.46%",
     "uptimeYear": "70.14%",
     "time": 1853,
     "timeDay": 490,
@@ -1701,7 +1701,7 @@
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 659,
-      "2026-12-23": 239
+      "2026-12-23": 265
     }
   },
   {
@@ -1709,17 +1709,17 @@
     "url": "https://world.openfoodfacts.net",
     "icon": "https://icons.duckduckgo.com/ip3/world.openfoodfacts.net.ico",
     "slug": "staging-deployment",
-    "status": "down",
+    "status": "up",
     "uptime": "99.74%",
-    "uptimeDay": "92.33%",
-    "uptimeWeek": "97.38%",
-    "uptimeMonth": "96.53%",
+    "uptimeDay": "90.70%",
+    "uptimeWeek": "97.40%",
+    "uptimeMonth": "96.48%",
     "uptimeYear": "99.08%",
     "time": 2065,
-    "timeDay": 13534,
-    "timeWeek": 6633,
-    "timeMonth": 3363,
-    "timeYear": 2161,
+    "timeDay": 11102,
+    "timeWeek": 6304,
+    "timeMonth": 3342,
+    "timeYear": 2160,
     "dailyMinutesDown": {
       "2026-10-18": 19,
       "2026-10-19": 43,
@@ -1774,7 +1774,7 @@
       "2026-12-20": 19,
       "2026-12-21": 13,
       "2026-12-22": 63,
-      "2026-12-23": 48
+      "2026-12-23": 71
     }
   },
   {
@@ -1810,16 +1810,16 @@
     "url": "https://nutripatrol.openfoodfacts.net",
     "icon": "https://icons.duckduckgo.com/ip3/nutripatrol.openfoodfacts.net.ico",
     "slug": "nutri-patrol-staging",
-    "status": "down",
-    "uptime": "99.33%",
-    "uptimeDay": "96.73%",
-    "uptimeWeek": "99.39%",
-    "uptimeMonth": "99.86%",
-    "uptimeYear": "99.95%",
+    "status": "up",
+    "uptime": "99.32%",
+    "uptimeDay": "95.09%",
+    "uptimeWeek": "99.15%",
+    "uptimeMonth": "99.80%",
+    "uptimeYear": "99.94%",
     "time": 754,
-    "timeDay": 1388,
-    "timeWeek": 996,
-    "timeMonth": 723,
+    "timeDay": 1126,
+    "timeWeek": 940,
+    "timeMonth": 719,
     "timeYear": 740,
     "dailyMinutesDown": {
       "2026-01-15": 27,
@@ -1829,7 +1829,7 @@
       "2026-01-19": 43,
       "2026-11-02": 25,
       "2026-12-16": 15,
-      "2026-12-23": 47
+      "2026-12-23": 71
     }
   },
   {
@@ -1837,17 +1837,17 @@
     "url": "https://facets-kp.openfoodfacts.net/render-to-html?facet_tag=categories&value_tag=en:open-beauty-facts&lang_code=en&country=world",
     "icon": "https://icons.duckduckgo.com/ip3/facets-kp.openfoodfacts.net.ico",
     "slug": "knowledge-panels-for-facets-staging",
-    "status": "down",
+    "status": "up",
     "uptime": "99.19%",
-    "uptimeDay": "96.75%",
-    "uptimeWeek": "98.97%",
-    "uptimeMonth": "98.77%",
+    "uptimeDay": "95.11%",
+    "uptimeWeek": "98.99%",
+    "uptimeMonth": "98.71%",
     "uptimeYear": "99.75%",
-    "time": 1159,
-    "timeDay": 1525,
-    "timeWeek": 2572,
-    "timeMonth": 1358,
-    "timeYear": 1225,
+    "time": 1158,
+    "timeDay": 1223,
+    "timeWeek": 1062,
+    "timeMonth": 1333,
+    "timeYear": 1223,
     "dailyMinutesDown": {
       "2026-01-18": 42,
       "2026-02-25": 23,
@@ -1865,7 +1865,7 @@
       "2026-09-21": 58,
       "2026-11-02": 20,
       "2026-12-16": 494,
-      "2026-12-23": 47
+      "2026-12-23": 70
     }
   },
   {
@@ -1873,17 +1873,17 @@
     "url": "https://search.openfoodfacts.net/?q=Nutella",
     "icon": "https://icons.duckduckgo.com/ip3/search.openfoodfacts.net.ico",
     "slug": "search-staging",
-    "status": "down",
-    "uptime": "98.97%",
-    "uptimeDay": "96.77%",
-    "uptimeWeek": "99.23%",
-    "uptimeMonth": "99.80%",
-    "uptimeYear": "99.96%",
+    "status": "up",
+    "uptime": "98.96%",
+    "uptimeDay": "95.12%",
+    "uptimeWeek": "99.00%",
+    "uptimeMonth": "99.75%",
+    "uptimeYear": "99.95%",
     "time": 1447,
-    "timeDay": 1649,
-    "timeWeek": 1420,
-    "timeMonth": 1244,
-    "timeYear": 1604,
+    "timeDay": 1377,
+    "timeWeek": 1336,
+    "timeMonth": 1230,
+    "timeYear": 1601,
     "dailyMinutesDown": {
       "2026-04-24": 16,
       "2026-09-21": 99,
@@ -1891,7 +1891,7 @@
       "2026-11-02": 15,
       "2026-12-11": 9,
       "2026-12-16": 31,
-      "2026-12-23": 47
+      "2026-12-23": 70
     }
   },
   {
@@ -1899,22 +1899,22 @@
     "url": "https://ui.taxonomy.openfoodfacts.net",
     "icon": "https://icons.duckduckgo.com/ip3/ui.taxonomy.openfoodfacts.net.ico",
     "slug": "taxonomy-editor-staging",
-    "status": "down",
+    "status": "up",
     "uptime": "99.29%",
-    "uptimeDay": "96.79%",
-    "uptimeWeek": "99.24%",
-    "uptimeMonth": "99.82%",
+    "uptimeDay": "95.15%",
+    "uptimeWeek": "99.00%",
+    "uptimeMonth": "99.77%",
     "uptimeYear": "99.88%",
-    "time": 712,
-    "timeDay": 1457,
-    "timeWeek": 1286,
-    "timeMonth": 793,
-    "timeYear": 701,
+    "time": 711,
+    "timeDay": 1126,
+    "timeWeek": 1169,
+    "timeMonth": 781,
+    "timeYear": 700,
     "dailyMinutesDown": {
       "2026-02-19": 536,
       "2026-11-02": 10,
       "2026-12-16": 31,
-      "2026-12-23": 46
+      "2026-12-23": 70
     }
   },
   {
@@ -1922,17 +1922,17 @@
     "url": "https://prices.openfoodfacts.net/api/v1/status",
     "icon": "https://icons.duckduckgo.com/ip3/prices.openfoodfacts.net.ico",
     "slug": "open-prices-api-staging",
-    "status": "down",
+    "status": "up",
     "uptime": "99.28%",
-    "uptimeDay": "96.81%",
-    "uptimeWeek": "99.25%",
-    "uptimeMonth": "99.76%",
+    "uptimeDay": "95.16%",
+    "uptimeWeek": "99.01%",
+    "uptimeMonth": "99.71%",
     "uptimeYear": "99.95%",
-    "time": 1276,
-    "timeDay": 1415,
-    "timeWeek": 1534,
-    "timeMonth": 1973,
-    "timeYear": 1448,
+    "time": 1275,
+    "timeDay": 1092,
+    "timeWeek": 1379,
+    "timeMonth": 1924,
+    "timeYear": 1445,
     "dailyMinutesDown": {
       "2026-09-21": 108,
       "2026-10-14": 9,
@@ -1941,7 +1941,7 @@
       "2026-12-13": 14,
       "2026-12-15": 15,
       "2026-12-16": 30,
-      "2026-12-23": 46
+      "2026-12-23": 70
     }
   },
   {
