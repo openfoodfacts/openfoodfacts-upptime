@@ -249,7 +249,7 @@
     "time": 1889,
     "timeDay": 1507,
     "timeWeek": 1507,
-    "timeMonth": 1610,
+    "timeMonth": 1611,
     "timeYear": 1822,
     "dailyMinutesDown": {
       "2026-12-19": 136,
@@ -331,16 +331,16 @@
     "url": "https://api.folksonomy.openfoodfacts.org",
     "icon": "https://icons.duckduckgo.com/ip3/api.folksonomy.openfoodfacts.org.ico",
     "slug": "folksonomy-engine",
-    "status": "down",
+    "status": "up",
     "uptime": "99.30%",
-    "uptimeDay": "94.83%",
-    "uptimeWeek": "99.26%",
-    "uptimeMonth": "99.83%",
+    "uptimeDay": "94.54%",
+    "uptimeWeek": "99.22%",
+    "uptimeMonth": "99.82%",
     "uptimeYear": "99.69%",
     "time": 907,
-    "timeDay": 919,
-    "timeWeek": 911,
-    "timeMonth": 783,
+    "timeDay": 901,
+    "timeWeek": 904,
+    "timeMonth": 787,
     "timeYear": 881,
     "dailyMinutesDown": {
       "2026-01-19": 814,
@@ -351,7 +351,7 @@
       "2026-04-12": 14,
       "2026-11-02": 97,
       "2026-11-19": 6,
-      "2026-12-23": 74
+      "2026-12-23": 79
     }
   },
   {
@@ -490,7 +490,7 @@
       "2026-06-27": 1440,
       "2026-06-26": 1440,
       "2026-06-25": 727,
-      "2026-12-23": 1053,
+      "2026-12-23": 1061,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -1533,9 +1533,9 @@
     "slug": "datasette-instance-mirabelle",
     "status": "down",
     "uptime": "87.33%",
-    "uptimeDay": "81.59%",
+    "uptimeDay": "81.01%",
     "uptimeWeek": "14.43%",
-    "uptimeMonth": "46.46%",
+    "uptimeMonth": "46.44%",
     "uptimeYear": "70.14%",
     "time": 1853,
     "timeDay": 490,
@@ -1701,7 +1701,7 @@
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 659,
-      "2026-12-23": 265
+      "2026-12-23": 273
     }
   },
   {
@@ -1712,7 +1712,7 @@
     "status": "up",
     "uptime": "99.74%",
     "uptimeDay": "90.70%",
-    "uptimeWeek": "97.40%",
+    "uptimeWeek": "97.49%",
     "uptimeMonth": "96.48%",
     "uptimeYear": "99.08%",
     "time": 2065,
