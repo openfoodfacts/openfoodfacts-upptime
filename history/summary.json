@@ -240,23 +240,23 @@
     "url": "https://world.openfoodfacts.org/cgi/search.pl?search_terms=banania&search_simple=1&action=process&json=1",
     "icon": "https://icons.duckduckgo.com/ip3/world.openfoodfacts.org.ico",
     "slug": "search-api-v2",
-    "status": "down",
+    "status": "up",
     "uptime": "99.87%",
-    "uptimeDay": "79.15%",
-    "uptimeWeek": "89.04%",
-    "uptimeMonth": "97.48%",
+    "uptimeDay": "78.73%",
+    "uptimeWeek": "88.98%",
+    "uptimeMonth": "97.46%",
     "uptimeYear": "99.79%",
-    "time": 1883,
-    "timeDay": 1493,
-    "timeWeek": 1504,
-    "timeMonth": 1611,
+    "time": 1884,
+    "timeDay": 1510,
+    "timeWeek": 1508,
+    "timeMonth": 1613,
     "timeYear": 1820,
     "dailyMinutesDown": {
       "2026-12-19": 100,
       "2026-12-20": 244,
       "2026-12-21": 280,
       "2026-12-22": 216,
-      "2026-12-23": 270
+      "2026-12-23": 277
     }
   },
   {
@@ -394,7 +394,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "47.67%",
+    "uptimeYear": "47.66%",
     "time": 1190,
     "timeDay": 0,
     "timeWeek": 0,
@@ -490,7 +490,7 @@
       "2026-06-27": 1440,
       "2026-06-26": 1440,
       "2026-06-25": 727,
-      "2026-12-23": 1290,
+      "2026-12-23": 1298,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -1534,9 +1534,9 @@
     "slug": "datasette-instance-mirabelle",
     "status": "down",
     "uptime": "87.31%",
-    "uptimeDay": "65.13%",
+    "uptimeDay": "64.59%",
     "uptimeWeek": "14.43%",
-    "uptimeMonth": "45.92%",
+    "uptimeMonth": "45.90%",
     "uptimeYear": "70.09%",
     "time": 1853,
     "timeDay": 490,
@@ -1702,7 +1702,7 @@
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 659,
-      "2026-12-23": 502
+      "2026-12-23": 510
     }
   },
   {
