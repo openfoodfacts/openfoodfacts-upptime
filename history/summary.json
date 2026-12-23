@@ -240,15 +240,15 @@
     "url": "https://world.openfoodfacts.org/cgi/search.pl?search_terms=banania&search_simple=1&action=process&json=1",
     "icon": "https://icons.duckduckgo.com/ip3/world.openfoodfacts.org.ico",
     "slug": "search-api-v2",
-    "status": "down",
+    "status": "up",
     "uptime": "99.87%",
-    "uptimeDay": "77.61%",
-    "uptimeWeek": "88.95%",
-    "uptimeMonth": "97.46%",
+    "uptimeDay": "77.27%",
+    "uptimeWeek": "88.90%",
+    "uptimeMonth": "97.45%",
     "uptimeYear": "99.79%",
-    "time": 1893,
-    "timeDay": 1464,
-    "timeWeek": 1501,
+    "time": 1890,
+    "timeDay": 1481,
+    "timeWeek": 1505,
     "timeMonth": 1609,
     "timeYear": 1822,
     "dailyMinutesDown": {
@@ -256,7 +256,7 @@
       "2026-12-20": 244,
       "2026-12-21": 280,
       "2026-12-22": 216,
-      "2026-12-23": 227
+      "2026-12-23": 232
     }
   },
   {
@@ -488,7 +488,7 @@
       "2026-06-27": 1440,
       "2026-06-26": 1440,
       "2026-06-25": 727,
-      "2026-12-23": 939,
+      "2026-12-23": 946,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -1529,9 +1529,9 @@
     "slug": "datasette-instance-mirabelle",
     "status": "down",
     "uptime": "87.33%",
-    "uptimeDay": "89.49%",
+    "uptimeDay": "88.99%",
     "uptimeWeek": "14.43%",
-    "uptimeMonth": "46.72%",
+    "uptimeMonth": "46.71%",
     "uptimeYear": "70.16%",
     "time": 1853,
     "timeDay": 490,
@@ -1697,7 +1697,7 @@
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 659,
-      "2026-12-23": 151
+      "2026-12-23": 158
     }
   },
   {
@@ -1708,7 +1708,7 @@
     "status": "up",
     "uptime": "99.74%",
     "uptimeDay": "95.63%",
-    "uptimeWeek": "96.98%",
+    "uptimeWeek": "97.05%",
     "uptimeMonth": "96.64%",
     "uptimeYear": "99.09%",
     "time": 2064,
@@ -1835,7 +1835,7 @@
     "status": "up",
     "uptime": "99.19%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "98.56%",
+    "uptimeWeek": "98.63%",
     "uptimeMonth": "98.87%",
     "uptimeYear": "99.76%",
     "time": 1156,
