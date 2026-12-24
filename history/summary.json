@@ -238,16 +238,16 @@
     "url": "https://world.openfoodfacts.org/cgi/search.pl?search_terms=banania&search_simple=1&action=process&json=1",
     "icon": "https://icons.duckduckgo.com/ip3/world.openfoodfacts.org.ico",
     "slug": "search-api-v2",
-    "status": "down",
+    "status": "up",
     "uptime": "99.87%",
-    "uptimeDay": "82.46%",
-    "uptimeWeek": "88.93%",
+    "uptimeDay": "82.73%",
+    "uptimeWeek": "88.91%",
     "uptimeMonth": "97.45%",
     "uptimeYear": "99.79%",
     "time": 1880,
-    "timeDay": 1700,
-    "timeWeek": 1556,
-    "timeMonth": 1623,
+    "timeDay": 1711,
+    "timeWeek": 1557,
+    "timeMonth": 1624,
     "timeYear": 1821,
     "dailyMinutesDown": {
       "2026-12-19": 31,
@@ -255,7 +255,7 @@
       "2026-12-21": 280,
       "2026-12-22": 216,
       "2026-12-23": 277,
-      "2026-12-24": 75
+      "2026-12-24": 77
     }
   },
   {
@@ -489,7 +489,7 @@
       "2026-06-27": 1440,
       "2026-06-26": 1440,
       "2026-06-25": 727,
-      "2026-12-24": 342,
+      "2026-12-24": 355,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -1378,9 +1378,9 @@
     "slug": "open-pet-food-facts",
     "status": "down",
     "uptime": "99.11%",
-    "uptimeDay": "91.13%",
-    "uptimeWeek": "98.73%",
-    "uptimeMonth": "99.28%",
+    "uptimeDay": "90.21%",
+    "uptimeWeek": "98.60%",
+    "uptimeMonth": "99.25%",
     "uptimeYear": "99.61%",
     "time": 1486,
     "timeDay": 1682,
@@ -1407,7 +1407,7 @@
       "2026-11-18": 653,
       "2026-11-17": 299,
       "2026-11-24": 188,
-      "2026-12-24": 128
+      "2026-12-24": 141
     }
   },
   {
@@ -1534,9 +1534,9 @@
     "slug": "datasette-instance-mirabelle",
     "status": "down",
     "uptime": "87.28%",
-    "uptimeDay": "30.99%",
+    "uptimeDay": "30.06%",
     "uptimeWeek": "14.43%",
-    "uptimeMonth": "44.80%",
+    "uptimeMonth": "44.77%",
     "uptimeYear": "70.00%",
     "time": 1853,
     "timeDay": 436,
@@ -1702,7 +1702,7 @@
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 659,
-      "2026-12-24": 343,
+      "2026-12-24": 356,
       "2026-12-23": 651
     }
   },
